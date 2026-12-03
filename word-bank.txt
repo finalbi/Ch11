@@ -68,7 +68,7 @@ altar
 alter
 amass
 amaze
-amber
+amber
 amble
 amend
 amiss
@@ -138,7 +138,7 @@ awoke
 axial
 axiom
 axion
-azure
+azure
 bacon
 badge
 badly
@@ -208,7 +208,7 @@ blame
 bland
 blank
 blare
-blast
+blast
 blaze
 bleak
 bleat
@@ -277,7 +277,7 @@ bride
 brief
 brine
 bring
-brink
+brink
 briny
 brisk
 broad
@@ -346,10 +346,9 @@ cause
 cavil
 cease
 cedar
-cello
+cello
 chafe
 chaff
-
 chain
 chair
 chalk
@@ -416,11 +415,10 @@ cloak
 clock
 clone
 close
-cloth
+cloth
 cloud
 clout
 clove
-
 clown
 cluck
 clued
@@ -486,7 +484,7 @@ crimp
 crisp
 croak
 crock
-crone
+crone
 crony
 crook
 cross
@@ -556,7 +554,7 @@ dilly
 dimly
 diner
 dingo
-dingy
+dingy
 diode
 dirge
 dirty
@@ -626,7 +624,7 @@ dying
 eager
 eagle
 early
-earth
+earth
 easel
 eaten
 eater
@@ -696,7 +694,7 @@ extra
 exult
 eying
 fable
-facet
+facet
 faint
 fairy
 faith
@@ -765,14 +763,13 @@ flier
 fling
 flint
 flirt
-float
+float
 flock
 flood
 floor
 flora
 floss
 flour
-
 flout
 flown
 fluff
@@ -835,7 +832,7 @@ fuzzy
 gaffe
 gaily
 gamer
-gamma
+gamma
 gamut
 gassy
 gaudy
@@ -843,7 +840,6 @@ gauge
 gaunt
 gauze
 gavel
-
 gawky
 gayer
 gayly
@@ -905,7 +901,7 @@ graph
 grasp
 grass
 grate
-grave
+grave
 gravy
 graze
 great
@@ -975,7 +971,7 @@ heave
 heavy
 hedge
 hefty
-heist
+heist
 helix
 hello
 hence
@@ -1045,7 +1041,7 @@ input
 inter
 intro
 ionic
-irate
+irate
 irony
 islet
 issue
@@ -1115,7 +1111,7 @@ leaky
 leant
 leapt
 learn
-lease
+lease
 leash
 least
 leave
@@ -1185,7 +1181,7 @@ macro
 madam
 madly
 mafia
-magic
+magic
 magma
 maize
 major
@@ -1253,7 +1249,7 @@ moist
 molar
 moldy
 money
-month
+month
 moody
 moose
 moral
@@ -1265,7 +1261,6 @@ motif
 motor
 motto
 moult
-
 mound
 mount
 mourn
@@ -1323,7 +1318,7 @@ nudge
 nurse
 nutty
 nylon
-nymph
+nymph
 oaken
 obese
 occur
@@ -1336,7 +1331,6 @@ offal
 offer
 often
 olden
-
 older
 olive
 ombre
@@ -1393,7 +1387,7 @@ payee
 payer
 peace
 peach
-pearl
+pearl
 pecan
 pedal
 penal
@@ -1463,7 +1457,7 @@ posit
 posse
 pouch
 pound
-pouty
+pouty
 power
 prank
 prawn
@@ -1533,7 +1527,7 @@ quote
 quoth
 rabbi
 rabid
-racer
+racer
 radar
 radii
 radio
@@ -1603,7 +1597,7 @@ ripen
 riper
 risen
 riser
-risky
+risky
 rival
 river
 rivet
@@ -1672,7 +1666,7 @@ scene
 scent
 scion
 scoff
-scold
+scold
 scone
 scoop
 scope
@@ -1741,7 +1735,7 @@ shone
 shook
 shoot
 shore
-shorn
+shorn
 short
 shout
 shove
@@ -1758,7 +1752,6 @@ siege
 sieve
 sight
 sigma
-
 silky
 silly
 since
@@ -1811,7 +1804,7 @@ smart
 smash
 smear
 smell
-smelt
+smelt
 smile
 smirk
 smite
@@ -1829,7 +1822,6 @@ snarl
 sneak
 sneer
 snide
-
 sniff
 snipe
 snoop
@@ -1881,7 +1873,7 @@ spine
 spiny
 spire
 spite
-splat
+splat
 split
 spoil
 spoke
@@ -1951,7 +1943,7 @@ store
 stork
 storm
 story
-stout
+stout
 stove
 strap
 straw
@@ -2021,7 +2013,7 @@ tangy
 taper
 tapir
 tardy
-tarot
+tarot
 taste
 tasty
 tatty
@@ -2091,7 +2083,7 @@ topic
 torch
 torso
 torus
-total
+total
 totem
 touch
 tough
@@ -2160,7 +2152,7 @@ umbra
 uncle
 uncut
 under
-undid
+undid
 undue
 unfed
 unfit
@@ -2181,7 +2173,6 @@ urban
 urine
 usage
 usher
-
 using
 usual
 usurp
@@ -2230,7 +2221,7 @@ voter
 vouch
 vowel
 vying
-wacky
+wacky
 wafer
 wager
 wagon
@@ -2252,7 +2243,6 @@ weird
 welch
 welsh
 wench
-
 whack
 whale
 wharf
@@ -2300,7 +2290,7 @@ worse
 worst
 worth
 would
-wound
+wound
 woven
 wrack
 wrath
@@ -2323,4 +2313,3 @@ youth
 zebra
 zesty
 zonal
-

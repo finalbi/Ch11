@@ -8,15 +8,19 @@ public class Wordle {
 		File validF = new File("valid-words.txt");
 		List<String> valid = new BufferedReader(new FileReader(validF)).lines().toList();
 		List<String> bank = new BufferedReader(new FileReader(bankF)).lines().toList();
+		WordleSolver solver = new WordleSolver(bank,"crane");
 		int max = bank.size();
 		Random rand = new Random();
 		WordleGame game = new WordleGame(bank.get(rand.nextInt(0,max)),valid);
-		Scanner scan = new Scanner(System.in);
-		
+		//Scanner scan = new Scanner(System.in);
+		String last = "";
+		String result = "";
 		while (true) {
 			System.out.println("Enter Guess: ");
-			String response = game.guess(scan.nextLine());
-			System.out.println(response);
+			last = solver.nextGuess(last,result);
+			System.out.println(last);
+			result = game.guess(last);
+			System.out.println(WordleGame.format(result));
 			if (game.isSolved()) { 
 				System.out.println("YOU WIN!");
 				break;

@@ -19,14 +19,8 @@ public class WordleGame {
 		}
 		String result = "";
 		Map<Character,Integer> greens = new HashMap<>();
-		Map<Character,Integer> counts = new HashMap<>();
+		Map<Character,Integer> counts = getLetterCounts(word, x -> true);
 		for(int i = 0; i < 5;i++) {
-			if (counts.containsKey(secret.charAt(i))) {
-				counts.put(secret.charAt(i),counts.get(secret.charAt(i)) + 1);
-			}
-			else {
-				counts.put(secret.charAt(i),1);
-			}
 			if (word.charAt(i) == secret.charAt(i)){
 				if (greens.containsKey(word.charAt(i))) {
 					greens.put(word.charAt(i),greens.get(word.charAt(i)) + 1);
@@ -41,7 +35,7 @@ public class WordleGame {
 				result += "-";
 			}
 			else if (word.charAt(i) == secret.charAt(i)){
-				result += "\u001B[32m" + "G" + "\u001B[0m";
+				result += "G" ;
 				counts.put(word.charAt(i), counts.get(word.charAt(i)) -1);
 			}
 			else if (secret.contains(word.charAt(i) + "")){
@@ -49,12 +43,36 @@ public class WordleGame {
 					greens.put(word.charAt(i), greens.get(word.charAt(i)) -1);
 				}
 				else {
-					result += "\u001B[33m" + "Y" + "\u001B[0m";
+					result += "Y";
 					counts.put(word.charAt(i), counts.get(word.charAt(i)) -1);
 				}
 			}
 		}
 		return result  + "  " + (6-guesses) + "/6";
+	}
+	public static String format(String str) {
+		String result = "";
+		for (int i = 0;i < str.length();i++) {
+			if (str.charAt(i) == 'G') result += "\u001B[32m" + "G" + "\u001B[0m";
+			else if (str.charAt(i) == 'Y') result += "\u001B[33m" + "Y" + "\u001B[0m";
+			else result += str.charAt(i);
+		}
+		return result;
+	}
+	public static Map<Character, Integer> getLetterCounts(String word, Predicate condition) {
+		
+		Map<Character, Integer> counts = new HashMap<>();
+		for(int i = 0; i < 5;i++) {
+			if (condition.valid()) {
+			if (counts.containsKey(word.charAt(i))) {
+				counts.put(word.charAt(i),counts.get(word.charAt(i)) + 1);
+			}
+			else {
+				counts.put(word.charAt(i),1);
+			}
+			}
+		}
+		return counts;
 	}
 	public boolean isOver() {return solved || guesses == 0;}
 	public int getGuessesLeft() {return guesses;}
