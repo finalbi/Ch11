@@ -1,5 +1,5 @@
 import java.util.*;
-
+import java.util.function.*;
 public class WordleGame {
 	private String secret;
 	private int guesses = 6;
@@ -11,6 +11,7 @@ public class WordleGame {
 	}
 	public String guess(String word) {
 		word = word.toLowerCase();
+		
 		if (!validWords.contains(word)) return "INVALID WORD!!!!";
 		if (isOver()) return "GAME OVER";
 		guesses--;
@@ -18,18 +19,8 @@ public class WordleGame {
 			solved = true;
 		}
 		String result = "";
-		Map<Character,Integer> greens = new HashMap<>();
-		Map<Character,Integer> counts = getLetterCounts(word, x -> true);
-		for(int i = 0; i < 5;i++) {
-			if (word.charAt(i) == secret.charAt(i)){
-				if (greens.containsKey(word.charAt(i))) {
-					greens.put(word.charAt(i),greens.get(word.charAt(i)) + 1);
-				}
-				else {
-					greens.put(word.charAt(i),1);
-				}
-			}
-		}
+		Map<Character,Integer> greens = getLetterCounts(word, x -> x == secret.charAt(x));
+		Map<Character,Integer> counts = getLetterCounts(secret, x -> true);
 		for(int i = 0; i < 5;i++) {
 			if (!counts.containsKey(word.charAt(i)) || counts.get(word.charAt(i)) == 0) {
 				result += "-";
@@ -59,20 +50,29 @@ public class WordleGame {
 		}
 		return result;
 	}
-	public static Map<Character, Integer> getLetterCounts(String word, Predicate condition) {
+	public static Map<Character, Integer> getLetterCounts(String word, Predicate<Integer> condition) {
 		
 		Map<Character, Integer> counts = new HashMap<>();
-		for(int i = 0; i < 5;i++) {
-			if (condition.valid()) {
-			if (counts.containsKey(word.charAt(i))) {
-				counts.put(word.charAt(i),counts.get(word.charAt(i)) + 1);
-			}
-			else {
-				counts.put(word.charAt(i),1);
-			}
+		for(int i = 0; i < word.length();i++) {
+			if (condition.test(i)) {
+				if (counts.containsKey(word.charAt(i))) {
+					counts.put(word.charAt(i),counts.get(word.charAt(i)) + 1);
+				}
+				else {
+					counts.put(word.charAt(i),1);
+				}
 			}
 		}
 		return counts;
+	}
+	public static int getLetterCount(String word, char c) {
+		int count = 0;
+		for(int i = 0; i < word.length();i++) {
+			if (c == word.charAt(i)) {
+				count++;
+			}
+		}
+		return count;
 	}
 	public boolean isOver() {return solved || guesses == 0;}
 	public int getGuessesLeft() {return guesses;}
